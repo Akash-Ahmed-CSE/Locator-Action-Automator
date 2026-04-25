@@ -24,6 +24,7 @@ Now introducing a **brand-new UI** for a smoother, cleaner, and more intuitive a
 The updated interface improves usability with better layout, clearer controls, and enhanced workflow management.
 
 ---
+<img width="824" height="527" alt="Screenshot 2026-04-25 173024" src="https://github.com/user-attachments/assets/996aa346-218f-42b9-a7f9-7cd2e08b769f" />
 
 ## 🚀 Getting Started
 
